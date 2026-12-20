@@ -728,27 +728,34 @@ button {
 
 /* Interactive Kerala Kasavu Invitation Card */
 .invitation-wrap {
-  max-width: 680px;
+  max-width: 1040px;
   margin: 0 auto;
+  perspective: 1200px;
 }
 
 .invitation-card {
-  background: var(--paper);
+  background: linear-gradient(145deg, #f8f0df, #fffaf0 48%, #f2e7d0);
   border: 2px solid var(--gold);
-  border-radius: var(--radius);
-  padding: 14px;
-  box-shadow: var(--shadow);
+  border-radius: 22px;
+  padding: clamp(12px, 2vw, 22px);
+  box-shadow: 0 28px 70px rgba(53, 42, 20, 0.16), 0 5px 16px rgba(53, 42, 20, 0.06);
   position: relative;
   overflow: hidden;
+  transition: box-shadow 500ms ease, border-color 500ms ease;
+}
+
+.invitation-card:hover {
+  border-color: #c89b43;
+  box-shadow: 0 34px 82px rgba(53, 42, 20, 0.2), 0 8px 24px rgba(53, 42, 20, 0.08);
 }
 
 .invitation-card::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(120deg, transparent 35%, rgba(228, 204, 142, 0.22) 50%, transparent 65%);
+  background: linear-gradient(120deg, transparent 35%, rgba(228, 204, 142, 0.14) 50%, transparent 65%);
   transform: translateX(-100%);
-  transition: transform 0.9s ease;
+  transition: transform 1.2s cubic-bezier(0.2, 0.7, 0.2, 1);
   pointer-events: none;
 }
 
@@ -761,23 +768,38 @@ button {
   isolation: isolate;
   overflow: hidden;
   border: 1px solid rgba(197, 155, 72, 0.72);
-  border-radius: 9px;
-  padding: clamp(30px, 5vw, 48px) clamp(22px, 6vw, 58px);
+  border-radius: 14px;
+  padding: clamp(38px, 6vw, 72px) clamp(24px, 7vw, 86px);
   text-align: center;
-  background: linear-gradient(145deg, #fffaf0, #f5ecd8 72%, #fff9ed);
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(255,255,255,.82), transparent 58%),
+    linear-gradient(145deg, #fffaf0, #f7eedc 72%, #fff9ed);
 }
+
+.invitation-kasavu-border::before,
+.invitation-kasavu-border::after {
+  content: "✦";
+  position: absolute;
+  color: rgba(180, 137, 54, 0.42);
+  font-size: 1.15rem;
+  pointer-events: none;
+}
+
+.invitation-kasavu-border::before { top: 18px; left: 20px; }
+.invitation-kasavu-border::after { right: 20px; bottom: 18px; }
 
 .invitation-content {
   position: relative;
   z-index: 2;
-  width: min(100%, 520px);
+  width: min(100%, 540px);
   margin-inline: auto;
 }
 
 .invitation-top-crest {
   display: flex;
   justify-content: center;
-  margin: 0 auto 16px;
+  margin: 0 auto 20px;
+  animation: crestFloat 5s ease-in-out infinite;
 }
 
 .invitation-top-crest svg {
@@ -791,11 +813,48 @@ button {
 }
 
 .invitation-heading {
+  position: relative;
+  display: table;
+  max-width: 100%;
   font-family: 'Gayathri', 'Anek Malayalam', sans-serif;
   font-weight: 700;
   letter-spacing: 0;
-  font-size: clamp(1.9rem, 4.2vw, 2.65rem);
-  margin: 14px 0 4px;
+  font-size: clamp(2rem, 4.5vw, 2.8rem);
+  line-height: 1.3;
+  margin: 14px auto 28px;
+  padding: 0 10px 12px;
+  opacity: 0;
+  transform: translateY(12px) scale(0.98);
+  text-shadow: 0 2px 0 rgba(255, 253, 248, 0.9);
+}
+
+.invitation-heading.ml-gradient {
+  background: linear-gradient(110deg, #173b2c 0%, #285d43 52%, #9b762d 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 0 rgba(255, 253, 248, 0.9)) drop-shadow(0 4px 10px rgba(30, 59, 43, 0.12));
+}
+
+.invitation-heading::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 2px;
+  width: min(220px, 76%);
+  height: 2px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, transparent, #b48936 20%, #e0c77f 50%, #b48936 80%, transparent);
+  transform: translateX(-50%) scaleX(0);
+  transform-origin: center;
+}
+
+.invitation-wrap.visible .invitation-heading {
+  animation: invitationTitleEnter 780ms cubic-bezier(0.22, 1, 0.36, 1) 100ms forwards;
+}
+
+.invitation-wrap.visible .invitation-heading::after {
+  animation: invitationTitleUnderline 700ms cubic-bezier(0.22, 1, 0.36, 1) 420ms forwards;
 }
 
 .invitation-text {
@@ -805,27 +864,62 @@ button {
 }
 
 .invitation-sub {
-  font-size: 0.66rem;
-  letter-spacing: 0.26em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: 0.68rem;
+  letter-spacing: 0.2em;
   color: var(--gold);
-  margin: 0 0 26px;
+  margin: 0 0 42px;
   font-weight: 600;
   text-transform: uppercase;
 }
 
+.invitation-sub::before,
+.invitation-sub::after {
+  content: "";
+  width: clamp(24px, 7vw, 58px);
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(180, 137, 54, 0.72));
+}
+
+.invitation-sub::after {
+  transform: scaleX(-1);
+}
+
+.invitation-salutation,
+.invitation-closing {
+  margin: 22px auto;
+  color: var(--emerald);
+  font-family: 'Noto Sans Malayalam', sans-serif;
+  font-size: clamp(1rem, 1.8vw, 1.12rem);
+  font-weight: 500;
+  line-height: 1.8;
+  text-align: center;
+}
+
 .invitation-text {
-  max-width: 520px;
-  margin: 26px auto 24px;
-  color: var(--ink);
-  font-size: clamp(1rem, 2.2vw, 1.12rem);
-  line-height: 2;
+  max-width: 740px;
+  margin: 24px auto;
+  color: #443d31;
+  font-size: clamp(1.08rem, 2vw, 1.32rem);
+  line-height: 2.05;
+  text-align: center;
+  text-wrap: pretty;
+}
+
+.invitation-text strong {
+  color: var(--emerald);
+  font-weight: 700;
 }
 
 .invitation-details-pill {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
-  margin: 28px auto 36px;
+  gap: 16px;
+  max-width: 800px;
+  margin: 38px auto 42px;
   text-align: center;
 }
 
@@ -833,13 +927,28 @@ button {
   display: grid;
   justify-items: center;
   gap: 4px;
-  padding: 14px 12px;
+  padding: 22px 16px;
   border: 1px solid rgba(180, 137, 54, 0.48);
-  border-radius: 10px;
-  background: rgba(255, 252, 243, 0.76);
-  box-shadow: 0 6px 16px rgba(44, 40, 32, 0.06);
+  border-radius: 17px;
+  background: linear-gradient(145deg, rgba(255, 253, 247, 0.95), rgba(245, 236, 216, 0.85));
+  box-shadow: 0 8px 20px rgba(44, 40, 32, 0.07);
   color: var(--emerald);
   line-height: 1.5;
+  transition: transform 420ms cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 420ms ease, border-color 420ms ease;
+}
+
+.invitation-wrap.visible .invitation-details-pill > span:first-child {
+  animation: invitationDetailEnter 600ms cubic-bezier(0.22, 1, 0.36, 1) 240ms both;
+}
+
+.invitation-wrap.visible .invitation-details-pill > span:last-child {
+  animation: invitationDetailEnter 600ms cubic-bezier(0.22, 1, 0.36, 1) 360ms both;
+}
+
+.invitation-details-pill > span:hover {
+  transform: translateY(-5px);
+  border-color: rgba(180, 137, 54, 0.8);
+  box-shadow: 0 16px 30px rgba(44, 40, 32, 0.13);
 }
 
 .invitation-details-pill i {
@@ -867,7 +976,7 @@ button {
 }
 
 .invite-seal-btn {
-  padding: 14px 26px;
+  padding: 17px 32px;
   border-radius: 999px;
   border: 1px solid var(--vermilion);
   background: var(--vermilion);
@@ -877,12 +986,39 @@ button {
   text-transform: uppercase;
   font-weight: 600;
   max-width: 100%;
-  transition: transform 0.2s ease, background-color 0.2s ease;
+  transition: transform 400ms cubic-bezier(0.2, 0.8, 0.2, 1), background-color 300ms ease, box-shadow 400ms ease;
+  box-shadow: 0 12px 26px rgba(126, 41, 33, 0.2);
 }
 
 .invite-seal-btn:hover {
   background: #a43c32;
-  transform: scale(1.03);
+  transform: translateY(-3px) scale(1.025);
+  box-shadow: 0 16px 30px rgba(126, 41, 33, 0.26);
+}
+
+.invite-seal-btn:focus-visible {
+  outline: 3px solid var(--gold-light);
+  outline-offset: 3px;
+}
+
+@keyframes invitationTitleEnter {
+  from { opacity: 0; transform: translateY(12px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes invitationTitleUnderline {
+  from { transform: translateX(-50%) scaleX(0); }
+  to { transform: translateX(-50%) scaleX(1); }
+}
+
+@keyframes invitationDetailEnter {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes crestFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
 }
 
 /* VENUE & ILLUSTRATED MAP */
@@ -1904,6 +2040,11 @@ button {
   }
 
   .reveal {
+    opacity: 1;
+    transform: none;
+  }
+
+  .invitation-heading {
     opacity: 1;
     transform: none;
   }
