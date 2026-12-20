@@ -817,6 +817,7 @@ button {
   display: table;
   max-width: 100%;
   font-family: 'Gayathri', 'Anek Malayalam', sans-serif;
+  color: var(--emerald);
   font-weight: 700;
   letter-spacing: 0;
   font-size: clamp(2rem, 4.5vw, 2.8rem);
