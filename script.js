@@ -166,40 +166,6 @@ if (copyBtn && copyFeedback) {
   });
 }
 
-// Gallery Photo Lightbox
-const lightbox = document.getElementById("lightbox");
-const lightboxImg = document.getElementById("lightboxImg");
-const lightboxCaption = document.getElementById("lightboxCaption");
-const lightboxClose = document.getElementById("lightboxClose");
-
-if (lightbox && lightboxImg && lightboxCaption && lightboxClose) {
-  const closeLightbox = () => {
-    lightbox.hidden = true;
-    lightboxImg.src = "";
-  };
-
-  document.querySelectorAll("[data-lightbox-src]").forEach((card) => {
-    card.addEventListener("click", () => {
-      lightboxImg.src = card.getAttribute("data-lightbox-src") || "";
-      lightboxImg.alt = card.querySelector("img")?.alt || "Wedding moment";
-      lightboxCaption.textContent = card.getAttribute("data-lightbox-caption") || "";
-      lightbox.hidden = false;
-    });
-  });
-
-  lightboxClose.addEventListener("click", closeLightbox);
-  lightbox.addEventListener("click", (event) => {
-    if (event.target === lightbox) {
-      closeLightbox();
-    }
-  });
-  document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && !lightbox.hidden) {
-      closeLightbox();
-    }
-  });
-}
-
 // Clear any previously saved local test comments or RSVPs
 try {
   localStorage.removeItem("aa_wedding_wishes");
@@ -344,7 +310,7 @@ if (sparkleLayer && !reduceMotion) {
   });
 
   // 3D Gentle Tilt & Golden Spotlight on Cards
-  document.querySelectorAll(".ceremony-card, .moment-card, .photo-arch-frame").forEach((card) => {
+  document.querySelectorAll(".ceremony-card, .photo-arch-frame").forEach((card) => {
     card.addEventListener("pointermove", (event) => {
       if (event.pointerType === "touch") return;
       const rect = card.getBoundingClientRect();

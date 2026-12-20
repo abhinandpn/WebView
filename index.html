@@ -9,7 +9,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anek+Malayalam:wght@600;700;800&family=Baloo+Chettan+2:wght@600;700;800&family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600;1,700&family=Noto+Serif+Malayalam:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anek+Malayalam:wght@400;500;600;700;800&family=Baloo+Chettan+2:wght@600;700;800&family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600;1,700&family=Gayathri:wght@400;700&family=Noto+Sans+Malayalam:wght@300;400;500;600;700;800&family=Noto+Serif+Malayalam:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -160,6 +160,17 @@
             <circle cx="855" cy="245" r="2.4" class="firefly-float-delay" />
             <circle cx="645" cy="195" r="1.9" class="firefly-float-delay" />
             <circle cx="795" cy="190" r="2.1" class="firefly-float" />
+          </g>
+
+          <!-- Drifting tropical leaves -->
+          <g class="panorama-leaves" transform="translate(420 150)" aria-hidden="true">
+            <path d="M0,0 C10,-8 22,-7 28,0 C19,8 8,8 0,0 Z" fill="#4f8254" />
+            <path d="M0,0 C9,-7 19,-7 25,0 C17,7 8,7 0,0 Z" fill="#d98d1e" />
+            <path d="M0,0 C8,-7 18,-6 23,0 C16,7 7,7 0,0 Z" fill="#fff4d1" />
+          </g>
+          <g class="panorama-leaves panorama-leaves-alt" transform="translate(1010 185)" aria-hidden="true">
+            <path d="M0,0 C10,-8 22,-7 28,0 C19,8 8,8 0,0 Z" fill="#3d7348" />
+            <path d="M0,0 C9,-7 19,-7 25,0 C17,7 8,7 0,0 Z" fill="#e5a922" />
           </g>
 
           <!-- Swaying Coconut Palms Background -->
@@ -479,15 +490,18 @@
             </g>
           </g>
 
-          <!-- RIGHT: Animated Cartoon Thalappoli Bridesmaids in Kasavu Sarees -->
+          <!-- Thalappoli attendants balancing the procession on the right -->
           <g transform="translate(950, 236)">
             <g class="musician-bounce">
-              <!-- Bridesmaid 1 -->
+              <!-- Kerala set-mundu: cream wrap, maroon blouse, and kasavu shoulder cloth -->
               <path d="M12,56 L42,56 L46,108 L8,108 Z" fill="#fffdf6" stroke="#c59b48" stroke-width="1" />
-              <rect x="9" y="100" width="36" height="5" fill="#c59b48" />
+              <path d="M9,99 L45,99 L46,105 L8,105 Z" fill="#d5ab57" />
               <path d="M14,32 L40,32 L42,58 L12,58 Z" fill="#8f3229" />
-              <path d="M14,32 L41,66 L34,70 L12,38 Z" fill="#fffdf6" stroke="#c59b48" stroke-width="1" />
+              <path d="M14,32 L41,66 L34,70 L12,38 Z" fill="#fffdf6" stroke="#d5ab57" stroke-width="2" />
+              <path d="M16,34 L38,64" stroke="#b48936" stroke-width="1.2" />
               <path d="M16,20 C16,7 38,7 38,20 L40,35 L14,35 Z" fill="#1e1b1c" />
+              <path d="M15,20 C12,27 14,39 17,45 L21,43 L20,31 Z" fill="#1e1b1c" />
+              <path d="M39,20 C43,30 41,42 38,50 L35,47 L36,30 Z" fill="#1e1b1c" />
               <circle cx="27" cy="20" r="9.5" fill="#cf9270" />
               <path d="M17,18 C19,11 26,10 27,13 C28,10 35,11 37,18 C34,14 20,14 17,18 Z" fill="#1e1b1c" />
               <path d="M18,14 C22,9 32,9 36,14" fill="none" stroke="#fffef6" stroke-width="3.5" stroke-dasharray="1 4" />
@@ -497,7 +511,9 @@
               </g>
               <circle cx="27" cy="15.5" r="1.2" fill="#8f3229" />
               <path d="M24,24 Q27,26.5 30,24" stroke="#8f3229" stroke-width="1.2" fill="none" />
-              <!-- Brass Thalappoli Plate with Glowing Flame -->
+              <circle cx="16.5" cy="25" r="2" fill="#d5ab57" />
+              <circle cx="37.5" cy="25" r="2" fill="#d5ab57" />
+              <path d="M20,31 Q27,38 34,31" fill="none" stroke="#d5ab57" stroke-width="2" />
               <ellipse cx="8" cy="54" rx="12" ry="3.5" fill="#d5ab57" stroke="#8f6722" stroke-width="0.8" />
               <circle cx="8" cy="51" r="3" fill="#fff4d1" />
               <path d="M8,49 C6,45 8,41 10,45 Z" fill="#ff9f1c" class="flame-flicker" />
@@ -506,12 +522,16 @@
 
           <g transform="translate(1035, 240)">
             <g class="musician-bounce-alt">
-              <!-- Bridesmaid 2 -->
-              <path d="M12,56 L42,56 L46,104 L8,104 Z" fill="#fffdf6" stroke="#c59b48" stroke-width="1" />
-              <rect x="9" y="96" width="36" height="5" fill="#c59b48" />
-              <path d="M14,32 L40,32 L42,58 L12,58 Z" fill="#243b2d" />
-              <path d="M14,32 L41,66 L34,70 L12,38 Z" fill="#fffdf6" stroke="#c59b48" stroke-width="1" />
+              <!-- Deep-green pleated sari with a red blouse and gold-edged pallu -->
+              <path d="M12,56 L42,56 L46,104 L8,104 Z" fill="#234632" stroke="#c59b48" stroke-width="1" />
+              <path d="M16,60 L15,96 M22,58 L22,98 M29,58 L30,98 M36,58 L38,96" stroke="#3d7348" stroke-width="1" opacity="0.85" />
+              <path d="M9,95 L45,95 L46,101 L8,101 Z" fill="#d5ab57" />
+              <path d="M14,32 L40,32 L42,58 L12,58 Z" fill="#8f3229" />
+              <path d="M14,32 L41,66 L34,70 L12,38 Z" fill="#f3d488" stroke="#b48936" stroke-width="1.5" />
+              <path d="M16,34 L38,64" stroke="#fff0bd" stroke-width="1" />
               <path d="M16,20 C16,7 38,7 38,20 L40,35 L14,35 Z" fill="#1e1b1c" />
+              <path d="M15,20 C12,28 14,40 17,46 L21,44 L20,31 Z" fill="#1e1b1c" />
+              <path d="M39,20 C43,30 41,42 38,50 L35,47 L36,30 Z" fill="#1e1b1c" />
               <circle cx="27" cy="20" r="9.5" fill="#ca8b68" />
               <path d="M17,18 C19,11 26,10 27,13 C28,10 35,11 37,18 C34,14 20,14 17,18 Z" fill="#1e1b1c" />
               <path d="M18,14 C22,9 32,9 36,14" fill="none" stroke="#fffef6" stroke-width="3.5" stroke-dasharray="1 4" />
@@ -521,6 +541,9 @@
               </g>
               <circle cx="27" cy="15.5" r="1.2" fill="#8f3229" />
               <path d="M24,24 Q27,26.5 30,24" stroke="#8f3229" stroke-width="1.2" fill="none" />
+              <circle cx="16.5" cy="25" r="2" fill="#d5ab57" />
+              <circle cx="37.5" cy="25" r="2" fill="#d5ab57" />
+              <path d="M20,31 Q27,38 34,31" fill="none" stroke="#d5ab57" stroke-width="2" />
               <ellipse cx="8" cy="54" rx="12" ry="3.5" fill="#d5ab57" stroke="#8f6722" stroke-width="0.8" />
               <circle cx="8" cy="51" r="3" fill="#fff4d1" />
               <path d="M8,49 C6,45 8,41 10,45 Z" fill="#ff9f1c" class="flame-flicker-alt" />
@@ -560,7 +583,7 @@
         <div class="section-heading reveal">
           <p class="eyebrow">Our Story</p>
           <h2 class="display-title">It all started <em>with a blessing.</em></h2>
-          <p class="section-en-sub">Two hearts uniting in love</p>
+          <p class="section-en-sub">Two hearts united in love</p>
         </div>
 
         <div class="story-grid">
@@ -569,33 +592,6 @@
               <img src="couple.jpeg" alt="Aadarsh and Anamika smiling together in traditional Kerala attire">
             </div>
             <span class="photo-caption">Adarsh &amp; Anamika · Kozhikode, Kerala</span>
-
-            <!-- Cute Animated Cartoon Chibi Couple Sticker on Photo Corner -->
-            <div class="cartoon-sticker" aria-hidden="true" title="Made for each other">
-              <svg viewBox="0 0 110 92" class="chibi-svg">
-                <circle cx="55" cy="46" r="42" fill="#f6eedc" stroke="#b48936" stroke-width="2" stroke-dasharray="4 2" />
-                <!-- Groom Chibi -->
-                <circle cx="38" cy="42" r="14" fill="#ca8b68" />
-                <path d="M24,40 C24,26 52,26 52,40 C46,32 30,32 24,40 Z" fill="#1e1b1c" />
-                <circle cx="34" cy="42" r="1.6" fill="#1f1a18" />
-                <circle cx="42" cy="42" r="1.6" fill="#1f1a18" />
-                <path d="M35,46 Q38,44 41,46" stroke="#1e1b1c" stroke-width="1.8" fill="none" />
-                <path d="M35,48 Q38,51 41,48" stroke="#fff" stroke-width="1.3" fill="none" />
-                <path d="M25,57 Q38,54 50,57 L48,74 L27,74 Z" fill="#f7eed9" stroke="#c59b48" stroke-width="1" />
-                <!-- Bride Chibi -->
-                <circle cx="70" cy="43" r="13.5" fill="#d09472" />
-                <path d="M56,42 C56,28 84,28 84,42 L86,62 L54,62 Z" fill="#1e1b1c" />
-                <circle cx="70" cy="43" r="13" fill="#d09472" />
-                <path d="M58,39 C63,32 77,32 82,39 C76,34 64,34 58,39 Z" fill="#1e1b1c" />
-                <circle cx="66" cy="43" r="1.6" fill="#1f1a18" />
-                <circle cx="74" cy="43" r="1.6" fill="#1f1a18" />
-                <circle cx="70" cy="37" r="1.4" fill="#8f3229" />
-                <path d="M67,48 Q70,51 73,48" stroke="#8f3229" stroke-width="1.4" fill="none" />
-                <path d="M59,57 Q70,55 81,57 L80,74 L60,74 Z" fill="#e59a28" stroke="#c59b48" stroke-width="1" />
-                <!-- Little heart -->
-                <path d="M54,19 C54,15 60,15 60,19 C60,23 54,26 54,26 C54,26 48,23 48,19 C48,15 54,15 54,19 Z" fill="#8f3229" class="heart-float" />
-              </svg>
-            </div>
           </div>
 
           <div class="story-copy reveal">
@@ -615,42 +611,8 @@
       </div>
     </section>
 
-    <!-- SECTION 2: THE JOURNEY & LIVE COUNTDOWN -->
-    <section class="journey-section section" id="journey">
+    <section class="countdown-section section" aria-label="Wedding countdown">
       <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Chapters Together</p>
-          <h2 class="display-title">The <em>Journey</em></h2>
-          <p class="ml-gradient section-ml-poster" lang="ml">ഒരുമിച്ചുള്ള മനോഹര യാത്ര</p>
-        </div>
-
-        <div class="timeline-grid reveal">
-          <article class="timeline-item">
-            <span class="timeline-dot"></span>
-            <span class="timeline-year">CHAPTER I</span>
-            <h3>FATE &amp; FIRST HELLO</h3>
-            <p>Two paths crossed under Kerala's skies, turning simple conversations into forever promises.</p>
-          </article>
-          <article class="timeline-item">
-            <span class="timeline-dot"></span>
-            <span class="timeline-year">CHAPTER II</span>
-            <h3>FAMILIES UNITED</h3>
-            <p>With elders' blessings, chandanam, and sweet payasam, two homes became one family.</p>
-          </article>
-          <article class="timeline-item">
-            <span class="timeline-dot"></span>
-            <span class="timeline-year">CHAPTER III</span>
-            <h3>NISHCHAYAM</h3>
-            <p>A sacred promise sealed in tradition, kasavu silk, and joyful laughter.</p>
-          </article>
-          <article class="timeline-item">
-            <span class="timeline-dot"></span>
-            <span class="timeline-year">FEB 2027</span>
-            <h3>THE MUHURTHAM</h3>
-            <p>Beneath the morning sun at Ulliyeri, we begin our forever together.</p>
-          </article>
-        </div>
-
         <!-- Emerald & Kasavu Countdown Card with Animated Nilavilakku Lamps -->
         <div class="countdown-banner reveal">
           <!-- Animated Lamp Left -->
@@ -708,7 +670,7 @@
         <div class="ceremony-cards">
           <!-- Card 1: Muhurtham -->
           <article class="ceremony-card reveal">
-            <span class="card-index">01</span>
+
             <div class="card-clipart" aria-hidden="true">
               <!-- Animated Thali & Jasmine Garland Clipart -->
               <svg viewBox="0 0 88 76" class="clipart-svg">
@@ -727,36 +689,9 @@
             </div>
             <span class="card-time">10:00 — 11:00 AM</span>
             <h3>Wedding Muhurtham</h3>
-            <p class="ml-poster card-ml" lang="ml">വിവാഹ മുഹൂർത്തം</p>
+            <p class="ml-poster card-ml ceremony-ml" lang="ml">വിവാഹ മുഹൂർത്തം</p>
             <p class="card-desc">Auspicious tying of the sacred Thali accompanied by Chenda Melam and Vedic chants.</p>
             <span class="card-place">Vadhu Griham · Bride's Residence</span>
-          </article>
-
-          <!-- Card 2: Traditional Sadya -->
-          <article class="ceremony-card reveal">
-            <span class="card-index">02</span>
-            <div class="card-clipart" aria-hidden="true">
-              <!-- Animated Banana Leaf Sadya Clipart -->
-              <svg viewBox="0 0 88 76" class="clipart-svg">
-                <!-- Banana leaf -->
-                <path d="M10,44 C14,22 68,20 78,38 C70,56 18,58 10,44 Z" fill="#4f8245" />
-                <path d="M12,42 Q44,38 76,38" stroke="#7eb36e" stroke-width="1.5" fill="none" />
-                <!-- Rice mound & curries -->
-                <ellipse cx="42" cy="44" rx="14" ry="8" fill="#fffdf6" />
-                <circle cx="26" cy="34" r="4" fill="#e59a28" />
-                <circle cx="38" cy="31" r="3.5" fill="#8f3229" />
-                <circle cx="51" cy="31" r="3.5" fill="#c97b32" />
-                <circle cx="62" cy="35" r="4" fill="#f3d488" />
-                <!-- Rising Payasam Steam -->
-                <path d="M36,22 Q33,15 37,10" stroke="#c59b48" stroke-width="1.5" fill="none" class="steam-rise" />
-                <path d="M46,21 Q49,14 45,9" stroke="#c59b48" stroke-width="1.5" fill="none" class="steam-rise-delay" />
-              </svg>
-            </div>
-            <span class="card-time">12:00 PM ONWARDS</span>
-            <h3>Kalyana Sadya</h3>
-            <p class="ml-poster card-ml" lang="ml">കല്യാണ സദ്യ</p>
-            <p class="card-desc">A traditional Kerala vegetarian feast served on fresh plantain leaves with warm Palada Payasam.</p>
-            <span class="card-place">Vadhu Griham · Ulliyeri</span>
           </article>
 
           <!-- Card 3: Family Gathering -->
@@ -779,9 +714,9 @@
                 <line x1="54" y1="58" x2="54" y2="65" stroke="#d5ab57" stroke-width="2" class="gentle-sway" />
               </svg>
             </div>
-            <span class="card-time">FROM 3:00 PM</span>
+            <span class="card-time">FROM 3:00 PM ONWARDS</span>
             <h3>Family Gathering</h3>
-            <p class="ml-poster card-ml" lang="ml">സൗഹൃദ വിരുന്ന്</p>
+            <p class="ml-poster card-ml ceremony-ml" lang="ml">സൗഹൃദ വിരുന്ന്</p>
             <p class="card-desc">An intimate evening of music, laughter, and welcoming the newlyweds home.</p>
             <span class="card-place">Poomarathil · Groom's Family Residence</span>
           </article>
@@ -791,35 +726,34 @@
         <div class="invitation-wrap reveal" id="invitation">
           <div class="invitation-card" id="invitationCard">
             <div class="invitation-kasavu-border">
-              <div class="invitation-top-crest">
-                <svg viewBox="0 0 80 48" width="68" height="40" aria-hidden="true">
-                  <path d="M12,38 Q40,6 68,38" fill="none" stroke="#c59b48" stroke-width="1.5" />
-                  <circle cx="40" cy="20" r="8" fill="#8f3229" />
-                  <path d="M36,20 Q40,14 44,20 Q40,26 36,20 Z" fill="#f5e3af" />
-                  <circle cx="24" cy="28" r="3" fill="#c59b48" />
-                  <circle cx="56" cy="28" r="3" fill="#c59b48" />
-                </svg>
-                <p class="ml invitation-om">॥ ശ്രീ ഗണപതയേ നമഃ ॥</p>
+              <div class="invitation-content">
+                <div class="invitation-top-crest">
+                  <svg viewBox="0 0 80 48" width="68" height="40" aria-hidden="true">
+                    <path d="M12,38 Q40,6 68,38" fill="none" stroke="#c59b48" stroke-width="1.5" />
+                    <circle cx="40" cy="20" r="8" fill="#8f3229" />
+                    <path d="M36,20 Q40,14 44,20 Q40,26 36,20 Z" fill="#f5e3af" />
+                    <circle cx="24" cy="28" r="3" fill="#c59b48" />
+                    <circle cx="56" cy="28" r="3" fill="#c59b48" />
+                  </svg>
+                </div>
+
+                <h3 class="invitation-heading ml-gradient" lang="ml">വിവാഹ ക്ഷണക്കത്ത്</h3>
+                <p class="invitation-sub">TRADITIONAL INVITATION</p>
+
+                <p class="ml invitation-text">
+                  പ്രിയപ്പെട്ടവരേ,<br>
+                  കക്കഞ്ചേരി, ഉള്ളിയേരി പൂമഠത്തിൽ സുരേഷ് എൻ.യുടെ മകൻ <strong>ആദർശ് എൻ</strong>നും പൂക്കോട്ടൻ ചാലിൽ, ഉള്ളിയേരി വിനോദിൻ്റെ മകൾ <strong>അനാമിക</strong>യും തമ്മിലുള്ള വിവാഹം <strong>2027 ഫെബ്രുവരി 03 ബുധനാഴ്ച (മകരം 20)</strong> രാവിലെ 10:00 മുതൽ 11:00 വരെ ഉള്ള ശുഭമുഹൂർത്തത്തിൽ വധൂഗൃഹം, പൂക്കോട്ടൻ ചാലിൽ, ഉള്ളിയേരിയിൽ വെച്ച് നടത്തപ്പെടുന്നു. താങ്കളും കുടുംബവും ചടങ്ങിൽ പങ്കുചേർന്ന് അനുഗ്രഹിക്കണമെന്ന് സ്നേഹപൂർവ്വം ക്ഷണിക്കുന്നു.
+                </p>
+
+                <div class="invitation-details-pill">
+                  <span><i aria-hidden="true">✦</i><strong>Muhurtham</strong><b>10:00 – 11:00 AM</b></span>
+                  <span><i aria-hidden="true">✦</i><strong>Reception</strong><b>From 3:00 PM at Poomarathil</b></span>
+                </div>
+
+                <button class="invite-seal-btn" type="button" id="openInviteBlessing">
+                  <span>✿ Send Akshatham Blessing</span>
+                </button>
               </div>
-
-              <h3 class="invitation-heading ml-gradient" lang="ml">വിവാഹ ക്ഷണക്കത്ത്</h3>
-              <p class="invitation-sub">TRADITIONAL INVITATION</p>
-
-              <p class="ml invitation-text">
-                പ്രിയപ്പെട്ടവരേ,<br>
-                ഞങ്ങളുടെ പ്രിയപുത്രൻ <strong>ആദർശും</strong>, പ്രിയപുത്രി <strong>അനാമികയും</strong> തമ്മിലുള്ള ശുഭവിവാഹം
-                <strong>2027 ഫെബ്രുവരി 03 ബുധനാഴ്ച (മകരം 20)</strong> രാവിലെ 10:00-നും 11:00-നും ഇടയിലുള്ള ശുഭമുഹൂർത്തത്തിൽ
-                ഉള്ളിയേരി പൂക്കോട്ടൻ ചാലിൽ വധൂഗൃഹത്തിൽ വെച്ച് നടത്തുവാൻ നിശ്ചയിച്ചിരിക്കുന്നു.
-              </p>
-
-              <div class="invitation-details-pill">
-                <span>✦ Muhurtham: 10:00 – 11:00 AM</span>
-                <span>✦ Reception: From 3:00 PM at Poomarathil</span>
-              </div>
-
-              <button class="invite-seal-btn" type="button" id="openInviteBlessing">
-                <span>✿ Send Akshatham Blessing</span>
-              </button>
             </div>
           </div>
         </div>
@@ -945,125 +879,6 @@
       </div>
     </section>
 
-    <!-- SECTION 5: MOMENTS BEFORE FOREVER (Real Photos + Animated Cartoon Vignettes) -->
-    <section class="gallery-section section" id="gallery">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Captured Memories</p>
-          <h2 class="display-title">Moments <em>before forever</em></h2>
-          <p class="ml-poster section-ml-poster" lang="ml">ഓർമ്മകളുടെ മനോഹര നിമിഷങ്ങൾ</p>
-        </div>
-
-        <div class="moments-collage">
-          <!-- Real Photo 1: couple.jpeg -->
-          <figure class="moment-card moment-tall reveal" data-lightbox-src="couple.jpeg" data-lightbox-caption="Aadarsh &amp; Anamika — Traditional warmth under Kerala skies">
-            <img src="couple.jpeg" alt="Aadarsh and Anamika standing together in traditional Kerala mundu and yellow attire">
-            <figcaption>Together in grace</figcaption>
-          </figure>
-
-          <!-- Real Photo 2: selfi.jpeg -->
-          <figure class="moment-card reveal" data-lightbox-src="selfi.jpeg" data-lightbox-caption="Candid smiles — Aadarsh &amp; Anamika">
-            <img src="selfi.jpeg" alt="Candid close-up selfie of Aadarsh and Anamika smiling together">
-            <figcaption>Everyday smiles</figcaption>
-          </figure>
-
-          <!-- Animated Cartoon Vignette 1: Backwater Kettuvallam Date -->
-          <figure class="moment-card cartoon-card reveal">
-            <svg viewBox="0 0 360 300" class="vignette-svg" role="img" aria-label="Animated cartoon of Aadarsh and Anamika sailing on a Kerala backwater houseboat">
-              <defs>
-                <linearGradient id="vigSky1" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stop-color="#f8edd4" />
-                  <stop offset="100%" stop-color="#d7e6dc" />
-                </linearGradient>
-              </defs>
-              <rect width="360" height="300" fill="url(#vigSky1)" />
-              <circle cx="285" cy="68" r="32" fill="#f7c86a" opacity="0.7" />
-              <!-- Palms -->
-              <g transform="translate(30, 60)">
-                <g class="palm-sway">
-                  <path d="M12,130 Q20,65 28,15" stroke="#6f533a" stroke-width="6" fill="none" />
-                  <g transform="translate(28, 15)" fill="#45784d">
-                    <path d="M0,0 C-24,-12 -44,-2 -54,12 C-34,4 -16,2 0,3 Z" />
-                    <path d="M0,0 C-14,-24 -36,-28 -50,-18 C-30,-14 -14,-6 0,2 Z" />
-                    <path d="M0,0 C12,-24 34,-28 48,-16 C30,-12 16,-4 0,2 Z" />
-                    <path d="M0,0 C26,-10 46,2 54,18 C36,8 18,4 0,3 Z" />
-                  </g>
-                </g>
-              </g>
-              <!-- Water -->
-              <rect x="0" y="185" width="360" height="115" fill="#9fc4bc" />
-              <path d="M35,235 Q75,228 115,235 T195,235" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.5" class="water-ripple" />
-              <path d="M170,262 Q215,255 260,262" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.5" class="water-ripple" />
-              <!-- Bobbing Houseboat with Cartoon Couple -->
-              <g transform="translate(88, 145)">
-                <g class="boat-glide">
-                  <path d="M0,48 Q95,72 190,48 L170,64 Q95,78 20,64 Z" fill="#634025" />
-                  <path d="M36,48 C36,12 130,12 134,48 Z" fill="#d9ba82" stroke="#8c6838" stroke-width="1.5" />
-                  <!-- Groom & Bride sitting on boat deck -->
-                  <circle cx="146" cy="24" r="9" fill="#ca8b68" />
-                  <path d="M137,22 C138,14 154,14 155,22 Z" fill="#1e1b1c" />
-                  <rect x="138" y="33" width="16" height="17" rx="3" fill="#f7eed9" />
-                  <circle cx="163" cy="26" r="8.5" fill="#d09472" />
-                  <path d="M154,25 C154,16 172,16 172,25 L174,36 L152,36 Z" fill="#1e1b1c" />
-                  <circle cx="163" cy="26" r="8" fill="#d09472" />
-                  <path d="M156,23 C158,18 168,18 170,23 Z" fill="#1e1b1c" />
-                  <rect x="155" y="34" width="16" height="16" rx="3" fill="#f3d488" />
-                  <path d="M154,10 C154,6 159,6 159,10 C159,13 154,16 154,16 C154,16 149,13 149,10 C149,6 154,6 154,10 Z" fill="#8f3229" class="heart-float" />
-                </g>
-              </g>
-            </svg>
-            <figcaption>Backwater dreams</figcaption>
-          </figure>
-
-          <!-- Animated Cartoon Vignette 2: Oonjal (Traditional Swing) & Jasmine Shower -->
-          <figure class="moment-card cartoon-card reveal">
-            <svg viewBox="0 0 360 300" class="vignette-svg" role="img" aria-label="Animated cartoon of the bride and groom on a floral Kerala swing">
-              <rect width="360" height="300" fill="#f7efe0" />
-              <circle cx="180" cy="145" r="108" fill="#ece2ce" />
-              <!-- Flower-draped Swing (Oonjal) -->
-              <g class="swing-gentle">
-                <line x1="115" y1="20" x2="115" y2="198" stroke="#c59b48" stroke-width="3" />
-                <line x1="245" y1="20" x2="245" y2="198" stroke="#c59b48" stroke-width="3" />
-                <!-- Marigolds on ropes -->
-                <circle cx="115" cy="55" r="5" fill="#e59a28" />
-                <circle cx="115" cy="85" r="5" fill="#fffdf7" />
-                <circle cx="115" cy="115" r="5" fill="#e59a28" />
-                <circle cx="245" cy="55" r="5" fill="#e59a28" />
-                <circle cx="245" cy="85" r="5" fill="#fffdf7" />
-                <circle cx="245" cy="115" r="5" fill="#e59a28" />
-                <!-- Wooden Swing Plank -->
-                <rect x="98" y="196" width="164" height="10" rx="3" fill="#6f472b" />
-                <!-- Couple on swing -->
-                <g transform="translate(128, 114)">
-                  <!-- Groom -->
-                  <rect x="12" y="42" width="30" height="40" rx="4" fill="#fffdf6" stroke="#d5ab57" stroke-width="1" />
-                  <circle cx="27" cy="28" r="13" fill="#ca8b68" />
-                  <path d="M14,25 C14,13 40,13 40,25 Z" fill="#1e1b1c" />
-                  <circle cx="23" cy="28" r="1.5" fill="#1f1a18" />
-                  <circle cx="31" cy="28" r="1.5" fill="#1f1a18" />
-                  <path d="M23,33 Q27,31 31,33" stroke="#1e1b1c" stroke-width="1.8" fill="none" />
-                  <!-- Bride -->
-                  <rect x="52" y="44" width="30" height="38" rx="4" fill="#f3d488" stroke="#c59b48" stroke-width="1" />
-                  <circle cx="67" cy="30" r="12.5" fill="#d09472" />
-                  <path d="M53,28 C53,15 81,15 81,28 L83,46 L51,46 Z" fill="#1e1b1c" />
-                  <circle cx="67" cy="30" r="12" fill="#d09472" />
-                  <path d="M56,26 C60,18 74,18 78,26 Z" fill="#1e1b1c" />
-                  <circle cx="63" cy="30" r="1.5" fill="#1f1a18" />
-                  <circle cx="71" cy="30" r="1.5" fill="#1f1a18" />
-                  <circle cx="67" cy="24" r="1.3" fill="#8f3229" />
-                  <path d="M64,34 Q67,37 70,34" stroke="#8f3229" stroke-width="1.3" fill="none" />
-                </g>
-              </g>
-              <!-- Swaying Jasmine Buds -->
-              <circle cx="64" cy="96" r="4" fill="#fffdf7" stroke="#d5ab57" stroke-width="1" class="heart-float" />
-              <circle cx="294" cy="112" r="4" fill="#e59a28" class="heart-float" />
-            </svg>
-            <figcaption>Festive Oonjal joy</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
     <!-- CLOSING SUNSET BANNER (Sample-inspired Animated Kerala Sunset Panorama) -->
     <section class="closing-sunset" aria-label="Closing blessing banner">
       <svg viewBox="0 0 1440 420" preserveAspectRatio="xMidYMid slice" class="sunset-svg" aria-hidden="true">
@@ -1175,12 +990,6 @@
   </footer>
 
   <!-- Lightbox Modal for Gallery Photos -->
-  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo preview">
-    <button class="lightbox-close" type="button" id="lightboxClose" aria-label="Close preview">✕</button>
-    <img id="lightboxImg" src="" alt="">
-    <p id="lightboxCaption"></p>
-  </div>
-
   <!-- Wedding Background Song & Floating Mute Control -->
   <audio id="weddingSong" src="song.mp3" autoplay loop preload="metadata"></audio>
   <button class="music-toggle" type="button" id="musicToggle" aria-label="Play wedding song" aria-pressed="false">

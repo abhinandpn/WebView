@@ -461,21 +461,6 @@ button {
   color: var(--muted);
 }
 
-.cartoon-sticker {
-  position: absolute;
-  right: -18px;
-  bottom: 24px;
-  width: 108px;
-  height: 90px;
-  filter: drop-shadow(0 10px 18px rgba(30, 59, 43, 0.16));
-  animation: gentleFloat 4.2s ease-in-out infinite;
-}
-
-.chibi-svg {
-  width: 100%;
-  height: 100%;
-}
-
 .story-copy {
   max-width: 520px;
 }
@@ -641,6 +626,12 @@ button {
   margin-bottom: 62px;
 }
 
+.ceremony-cards:has(> .ceremony-card:nth-child(2):last-child) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 1020px;
+  margin-inline: auto;
+}
+
 .ceremony-card {
   position: relative;
   background: linear-gradient(155deg, #f8f1e1, #e8d9ba);
@@ -648,6 +639,9 @@ button {
   border-radius: var(--radius);
   padding: 36px 24px 32px;
   text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   box-shadow: 0 12px 30px rgba(44, 40, 32, 0.05);
   transition: transform 0.28s ease, box-shadow 0.28s ease;
 }
@@ -704,6 +698,11 @@ button {
   font-size: 1.15rem;
 }
 
+.ceremony-ml {
+  font-family: 'Noto Sans Malayalam', sans-serif;
+  font-weight: 700;
+}
+
 .card-desc {
   font-size: 0.9rem;
   color: var(--muted);
@@ -711,7 +710,9 @@ button {
 }
 
 .card-place {
-  display: inline-block;
+  display: block;
+  width: min(100%, 340px);
+  margin-top: auto;
   font-size: 0.72rem;
   letter-spacing: 0.08em;
   color: var(--emerald);
@@ -719,9 +720,15 @@ button {
   padding-top: 10px;
 }
 
+@media (max-width: 960px) {
+  .ceremony-cards:has(> .ceremony-card:nth-child(2):last-child) {
+    max-width: 760px;
+  }
+}
+
 /* Interactive Kerala Kasavu Invitation Card */
 .invitation-wrap {
-  max-width: 760px;
+  max-width: 680px;
   margin: 0 auto;
 }
 
@@ -750,11 +757,31 @@ button {
 }
 
 .invitation-kasavu-border {
-  border: 1px solid rgba(197, 155, 72, 0.65);
-  border-radius: 8px;
-  padding: clamp(26px, 4vw, 44px) clamp(20px, 4vw, 48px);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border: 1px solid rgba(197, 155, 72, 0.72);
+  border-radius: 9px;
+  padding: clamp(30px, 5vw, 48px) clamp(22px, 6vw, 58px);
   text-align: center;
-  background: radial-gradient(circle at top, #f9f2e3, #ebdec2);
+  background: linear-gradient(145deg, #fffaf0, #f5ecd8 72%, #fff9ed);
+}
+
+.invitation-content {
+  position: relative;
+  z-index: 2;
+  width: min(100%, 520px);
+  margin-inline: auto;
+}
+
+.invitation-top-crest {
+  display: flex;
+  justify-content: center;
+  margin: 0 auto 16px;
+}
+
+.invitation-top-crest svg {
+  display: block;
 }
 
 .invitation-om {
@@ -764,39 +791,83 @@ button {
 }
 
 .invitation-heading {
-  font-size: clamp(1.8rem, 3.6vw, 2.55rem);
-  margin: 8px 0 4px;
-}
-
-.invitation-sub {
-  font-size: 0.62rem;
-  letter-spacing: 0.26em;
-  color: var(--gold);
-  margin: 0 0 18px;
-  font-weight: 600;
+  font-family: 'Gayathri', 'Anek Malayalam', sans-serif;
+  font-weight: 700;
+  letter-spacing: 0;
+  font-size: clamp(1.9rem, 4.2vw, 2.65rem);
+  margin: 14px 0 4px;
 }
 
 .invitation-text {
-  max-width: 590px;
-  margin: 0 auto 22px;
+  font-family: 'Noto Sans Malayalam', sans-serif;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.invitation-sub {
+  font-size: 0.66rem;
+  letter-spacing: 0.26em;
+  color: var(--gold);
+  margin: 0 0 26px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.invitation-text {
+  max-width: 520px;
+  margin: 26px auto 24px;
   color: var(--ink);
-  font-size: 0.96rem;
-  line-height: 1.9;
+  font-size: clamp(1rem, 2.2vw, 1.12rem);
+  line-height: 2;
 }
 
 .invitation-details-pill {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px 24px;
-  font-size: 0.78rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 28px auto 36px;
+  text-align: center;
+}
+
+.invitation-details-pill > span {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  padding: 14px 12px;
+  border: 1px solid rgba(180, 137, 54, 0.48);
+  border-radius: 10px;
+  background: rgba(255, 252, 243, 0.76);
+  box-shadow: 0 6px 16px rgba(44, 40, 32, 0.06);
   color: var(--emerald);
+  line-height: 1.5;
+}
+
+.invitation-details-pill i {
+  color: var(--gold);
+  font-size: 0.9rem;
+  font-style: normal;
+}
+
+.invitation-details-pill strong {
+  color: var(--vermilion);
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.invitation-details-pill b {
+  font-size: 0.82rem;
   font-weight: 600;
-  margin-bottom: 24px;
+}
+
+@media (max-width: 560px) {
+  .invitation-details-pill {
+    grid-template-columns: 1fr;
+  }
 }
 
 .invite-seal-btn {
-  padding: 11px 22px;
+  padding: 14px 26px;
   border-radius: 999px;
   border: 1px solid var(--vermilion);
   background: var(--vermilion);
@@ -805,6 +876,7 @@ button {
   letter-spacing: 0.14em;
   text-transform: uppercase;
   font-weight: 600;
+  max-width: 100%;
   transition: transform 0.2s ease, background-color 0.2s ease;
 }
 
@@ -1182,6 +1254,17 @@ button {
   will-change: transform;
 }
 
+.panorama-leaves {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: leafDrift 8s ease-in-out infinite;
+}
+
+.panorama-leaves-alt {
+  animation-duration: 10s;
+  animation-delay: -4s;
+}
+
 .wing-flap {
   transform-box: fill-box;
   transform-origin: center bottom;
@@ -1395,6 +1478,11 @@ button {
 @keyframes leafSway {
   0%, 100% { transform: rotate(-1.8deg) skewX(-0.5deg); }
   50% { transform: rotate(2deg) skewX(0.5deg); }
+}
+
+@keyframes leafDrift {
+  0%, 100% { transform: translate(0, 0) rotate(-8deg); }
+  50% { transform: translate(12px, 18px) rotate(18deg); }
 }
 
 @keyframes palmSway {
@@ -1678,6 +1766,19 @@ button {
     padding: 28px 16px;
   }
 
+  .invitation-text {
+    padding-inline: 6px;
+    font-size: 0.9rem;
+  }
+
+  .invitation-sub {
+    letter-spacing: 0.16em;
+  }
+
+  .invitation-details-pill {
+    font-size: 0.76rem;
+  }
+
   .countdown {
     gap: clamp(8px, 3vw, 14px);
   }
@@ -1712,12 +1813,6 @@ button {
     min-width: 44px;
   }
 
-  .cartoon-sticker {
-    right: 0;
-    bottom: 16px;
-    width: 92px;
-    height: 78px;
-  }
 }
 
 /* FLOATING WEDDING SONG CONTROL */
