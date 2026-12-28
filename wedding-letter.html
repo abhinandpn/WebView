@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ml">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ebe0c9">
+  <meta name="description" content="വിവാഹ ക്ഷണക്കത്ത് — ആദർശ് എൻ.യും അനാമികയും">
+  <title>വിവാഹ ക്ഷണക്കത്ത് — ആദർശ് &amp; അനാമിക</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anek+Malayalam:wght@400;500;600;700;800&family=Baloo+Chettan+2:wght@600;700;800&family=Noto+Serif+Malayalam:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .letter-page { min-height: 100vh; padding: 28px 0 64px; }
+    .letter-nav { width: min(1040px, calc(100% - 48px)); margin: 0 auto 24px; }
+    .letter-nav a { display: inline-flex; align-items: center; gap: 8px; color: var(--emerald); font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .letter-page .invitation-wrap { width: min(1040px, calc(100% - 48px)); }
+    .letter-page .invitation-heading { opacity: 1; transform: none; }
+    .letter-page .invitation-heading::after { transform: translateX(-50%) scaleX(1); }
+    .letter-page .invitation-text, .letter-page .invitation-closing { font-size: clamp(1rem, 2vw, 1.15rem); }
+    @media print {
+      body { background: #fff; }
+      .kasavu-top-bar, .letter-nav { display: none; }
+      .letter-page { padding: 0; }
+      .invitation-card { box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="kasavu-top-bar" aria-hidden="true"></div>
+  <main class="letter-page">
+    <nav class="letter-nav"><a href="index.html">← Back to invitation</a></nav>
+    <div class="invitation-wrap">
+      <article class="invitation-card">
+        <div class="invitation-kasavu-border">
+          <div class="invitation-content">
+            <div class="invitation-top-crest" aria-hidden="true">
+              <svg viewBox="0 0 80 48" width="68" height="40">
+                <path d="M12,38 Q40,6 68,38" fill="none" stroke="#c59b48" stroke-width="1.5" />
+                <circle cx="40" cy="20" r="8" fill="#8f3229" />
+                <path d="M36,20 Q40,14 44,20 Q40,26 36,20 Z" fill="#f5e3af" />
+                <circle cx="24" cy="28" r="3" fill="#c59b48" />
+                <circle cx="56" cy="28" r="3" fill="#c59b48" />
+              </svg>
+            </div>
+            <h1 class="invitation-heading" lang="ml">വിവാഹ ക്ഷണക്കത്ത്</h1>
+            <p class="invitation-sub">TRADITIONAL INVITATION</p>
+            <p class="ml invitation-salutation">പ്രിയപ്പെട്ടവരേ,</p>
+            <p class="ml invitation-text">
+              കക്കഞ്ചേരി, ഉള്ളിയേരി പൂമഠത്തിൽ സുരേഷ് എൻ.യുടെ മകൻ <strong>ആദർശ് എൻ.</strong>യും പൂക്കോട്ടൻ ചാലിൽ, ഉള്ളിയേരി വിനോദിന്റെ മകൾ <strong>അനാമിക</strong>യും തമ്മിലുള്ള വിവാഹം <strong>2027 ഫെബ്രുവരി 03 ബുധനാഴ്ച (മകരം 20)</strong>, രാവിലെ 10:00 മുതൽ 11:00 വരെയുള്ള ശുഭമുഹൂർത്തത്തിൽ പൂക്കോട്ടൻ ചാലിൽ വധൂഗൃഹത്തിൽ വെച്ച് നടത്തപ്പെടുന്നു.
+            </p>
+            <p class="ml invitation-closing">ഈ മംഗളവേളയിൽ താങ്കളും കുടുംബവും സന്നിഹിതരായി വധൂവരന്മാരെ അനുഗ്രഹിക്കണമെന്ന് സ്നേഹപൂർവ്വം ക്ഷണിക്കുന്നു.</p>
+            <div class="invitation-details-pill">
+              <span><i aria-hidden="true">✦</i><strong>Muhurtham</strong><b>10:00 – 11:00 AM</b></span>
+              <span><i aria-hidden="true">✦</i><strong>Reception</strong><b>From 3:00 PM at Poomarathil</b></span>
+            </div>
+            <p class="signature">ആദർശ് &amp; അനാമിക</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+</body>
+</html>
