@@ -301,10 +301,11 @@ if (sparkleLayer && !reduceMotion) {
   document.addEventListener("pointerdown", (event) => {
     if (event.target.closest("a, button, input, textarea, select")) return;
     const isHeroCouple = Boolean(event.target.closest("#heroCouple"));
+    const isDetailCard = Boolean(event.target.closest(".invitation-details-pill > span"));
     spawnWonderBurst(
       event.clientX,
       event.clientY,
-      isHeroCouple ? 16 : 9,
+      isHeroCouple || isDetailCard ? 16 : 9,
       isHeroCouple ? ["♡", "✦", "✿", "♡"] : ["✦", "✿", "❋"]
     );
   });
