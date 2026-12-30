@@ -686,11 +686,17 @@ button {
 }
 
 .card-time {
-  display: block;
+  display: inline-block;
+  padding: 7px 15px 6px;
+  margin: 0 auto 2px;
+  border: 1px solid rgba(197, 155, 72, 0.48);
+  border-radius: 999px;
+  background: rgba(255, 250, 235, 0.72);
   font-size: 0.64rem;
-  letter-spacing: 0.2em;
-  color: var(--vermilion);
-  font-weight: 600;
+  letter-spacing: 0.17em;
+  color: #862d24;
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(93, 63, 24, 0.08);
 }
 
 .ceremony-card h3 {
