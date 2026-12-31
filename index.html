@@ -110,7 +110,7 @@
       </g>
 
       <!-- LEFT MARGIN: Hand-Drawn Lord Ganesha Etching with Sacred Halo Mandala -->
-      <g transform="translate(18, 255)" opacity="0.34">
+      <g id="ganesha-etching" transform="translate(18, 255)" opacity="0.34">
         <!-- Halo Mandala behind Ganesha -->
         <circle cx="28" cy="145" r="142" fill="url(#sacredGlow)" />
         <g transform="translate(28, 145)">
@@ -150,6 +150,9 @@
           <text x="92" y="180" text-anchor="middle" font-size="11" fill="#6E4E24" stroke="none" font-family="serif">ॐ</text>
         </g>
       </g>
+
+      <!-- Centered Ganesha etching for narrow screens, where the left margin is cropped. -->
+      <use href="#ganesha-etching" class="mobile-ganesha" transform="translate(700, 0) scale(1.15)" />
 
       <!-- RIGHT MARGIN: Sacred Trishul, Damaru & Kerala Temple Gopuram Etching -->
       <g transform="translate(1235, 225)" opacity="0.33">
